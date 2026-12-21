@@ -1,0 +1,10 @@
+name: ara3713
+version: 0.1.0
+authors:
+  - allyxzs
+description: "Clocks & Hours Rhythm & Rest Estimator — estimates rhythm over clock days: active and rest totals, active share of the day and an effort score from your own hours (ARA 3713, Crystal, local-first, EN/PT/ES)"
+license: MIT
+crystal: ">= 1.10.0"
+targets:
+  ara3713:
+    main: src/main.cr
